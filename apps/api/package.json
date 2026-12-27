@@ -1,0 +1,9 @@
+{
+  "name": "@shopsphere/api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json"
+  }
+}
