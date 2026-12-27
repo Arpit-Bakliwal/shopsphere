@@ -1,4 +1,5 @@
 import express from "express";
+import healthRoutes from "./modules/health/health.routes"
 
 const app = express();
 
@@ -11,5 +12,7 @@ app.get("/health", (_req, res) => {
     timestamp: new Date().toISOString()
   });
 });
+
+app.use("/health", healthRoutes);
 
 export default app;
